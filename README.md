@@ -100,4 +100,25 @@ python src/process_data.py
 - **Rubrics**: See `data/rubrik.xlsx` for evaluation criteria.
 
 ## 📝 License
-This project is for research and educational purposes.
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## 📚 Citation / Reference
+
+If you use this repository or dataset in your research, please cite our paper:
+
+```bibtex
+@inproceedings{yilmaz2026nosillyquestions,
+  author    = {Y{\i}lmaz, Edibe and Kostas, Kahraman},
+  title     = {There Are No Silly Questions: Evaluation of Offline LLM Capabilities from a Turkish Perspective},
+  booktitle = {6th International Artificial Intelligence and Data Science Congress (ICADA 2026): Proceedings Book, Full Papers},
+  doi           = {10.48550/arXiv.2603.09996},
+  editor    = {Alaybeyoğlu, Ayşegül and Kaya, Ebubekir and Sarp, Ümit},
+  year      = {2026},
+  month     = apr,
+  address   = {Nevşehir, Türkiye},
+  publisher = {Duvar Yayınları},
+  isbn      = {978-625-8756-91-3},
+  url       = {https://drive.google.com/file/d/1ddtotSwaj-MbGarNRU5rP3663vyJi7HO/view}
+}
+```
